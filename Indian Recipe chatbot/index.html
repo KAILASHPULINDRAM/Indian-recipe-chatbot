@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indian Recipe Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="chatbot-container">
+    <div class="chatbot-header">
+      <div class="header-content">
+        <i class="fas fa-utensils"></i>
+        <h1>Indian Recipe Chef</h1>
+      </div>
+    </div>
+
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="bot-message">
+        <div class="message-content">
+          <p>Namaste! 🙏 I can share Indian recipes, cooking tips, spice info, and substitutes. Try “biryani recipe” or “paneer butter masala”.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chatbot-input">
+      <input id="userInput" type="text" placeholder="Ask me about Indian recipes..." onkeypress="handleKeyPress(event)" autocomplete="off" />
+      <button class="send-btn" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <button class="chatbot-toggle" onclick="toggleChatbot()">
+    <i class="fas fa-comments"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
